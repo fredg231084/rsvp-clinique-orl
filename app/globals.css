@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background-color: #FAF7F0; }
+}
+
+@layer components {
+  .btn-attend {
+    @apply w-full py-3 px-4 rounded-lg text-sm cursor-pointer bg-white text-gray-500 transition-all duration-150 text-center select-none;
+    border: 1.5px solid #ddd;
+  }
+  .btn-attend.active-yes {
+    border-color: #1D9E75;
+    background-color: #E1F5EE;
+    color: #085041;
+    font-weight: 500;
+  }
+  .btn-attend.active-no {
+    border-color: #C4952A;
+    background-color: #FDF3E3;
+    color: #7A5210;
+    font-weight: 500;
+  }
+}
